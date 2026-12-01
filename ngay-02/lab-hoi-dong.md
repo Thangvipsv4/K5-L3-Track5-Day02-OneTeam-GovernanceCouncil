@@ -1,9 +1,11 @@
-# Lab Ngày 2 · Phiên hội đồng · Nhóm …
+# Lab Ngày 2 · Phiên hội đồng · Nhóm OneTeam
 
 > Chép kết quả từ [trang lab](../docs/lab/lab-ngay-2.html) vào đây. Điền mọi chỗ "…". Hai biên bản nằm ở `capstone/quyet-dinh/0002-*.md` và `0003-*.md`.
 
 - Ngày họp: …
 - Hồ sơ: MKT-07
+
+> OneTeam có một thành viên. Ngày họp, phân vai, ghi chép phiên Lab, điểm tự chấm và phần chữa bài hiện chưa được xác nhận.
 
 ## Phân vai
 
@@ -23,16 +25,19 @@ R người làm · A người ký, **đúng một** mỗi dòng · C hỏi ý ki
 
 | Quyết định | TGĐ | CT HĐ | TK VH | TK TC | MKT | Steward | DPO | DE |
 |---|---|---|---|---|---|---|---|---|
-| Đổi hệ số cước theo tuyến | … | … | … | … | … | … | … | … |
-| Đổi đơn vị tiền hoặc cách tổng hợp doanh thu | … | … | … | … | … | … | … | … |
-| Dùng số điện thoại hành khách cho SMS khuyến mãi | … | … | … | … | … | … | … | … |
-| Chia sẻ dữ liệu chuyến đi cho đối tác ngoài | … | … | … | … | … | … | … | … |
-| Mua công cụ catalog 2 tỷ đồng/năm | … | … | … | … | … | … | … | … |
+| Đổi hệ số cước theo tuyến | | | A | C | I | C | | R |
+| Đổi đơn vị tiền hoặc cách tổng hợp doanh thu | I | A | | C | C | R | | R |
+| Dùng số điện thoại hành khách cho SMS khuyến mãi | | A | C | | R | C | C | R |
+| Chia sẻ dữ liệu chuyến đi cho đối tác ngoài | I | A | C | | R | C | C | R |
+| Mua công cụ catalog 2 tỷ đồng/năm | A | C | | C | | I | | R |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
 
 Ô để trống thì xóa dấu ba chấm đi, đừng để lại.
+
+- Hệ số cước theo tuyến thuộc phạm vi Vận hành. Tài chính được tham vấn.
+- Thay đổi đơn vị tiền hoặc cách tổng hợp doanh thu ảnh hưởng đến nhiều owner.
 
 ## Ghi chép của quan sát viên
 
